@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.claude-listener</string>
+<key>CFBundleName</key><string>Abraclaudabra</string>
+<key>CFBundleDisplayName</key><string>Abraclaudabra</string>
+<key>CFBundleExecutable</key><string>abraclaudabra</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.3</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+<key>LSUIElement</key><true/>
+<key>NSHumanReadableCopyright</key><string>An unofficial helper. Not made by or affiliated with Anthropic.</string>
+<key>NSMicrophoneUsageDescription</key><string>Listens for the magic word you choose, to start a call. Audio stays on this Mac.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Recognizes the magic word you choose, on this Mac.</string>
+</dict></plist>

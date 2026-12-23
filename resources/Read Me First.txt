@@ -1,0 +1,37 @@
+ABRACLAUDABRA
+Say the magic word.
+
+Say "Call Claude" and your Mac starts a voice call with Claude. No keyboard, no Siri.
+
+You need: macOS 14 or later, and the Claude desktop app, signed in.
+
+INSTALL
+1. Drag Abraclaudabra into Applications.
+2. Open it from Applications. macOS will say it can't check the app, because it
+   isn't registered with Apple. Click Done, then go to System Settings >
+   Privacy & Security, scroll down, and click Open Anyway.
+   Only do this if you trust the person who sent it to you.
+3. Allow the three items in the setup window.
+4. Say "Call Claude". To choose your own magic word, change it in Settings and
+   click Practice.
+
+HOW IT BEHAVES
+- With Claude in front, it starts a call in the chat or session you're looking at.
+  From any other app, it opens a new chat.
+- Look for the magician's hat in the menu bar. Ears up means it's listening.
+  Pause it, or open Settings, from there.
+- It turns off during calls, while another app (such as Zoom) uses the mic, while
+  your Mac is locked or its screen is off, and after 5 idle minutes on battery.
+  It listens again afterward.
+- If you have Claude Duet, it gets its own magic word: "Call Duet".
+- Anyone near your Mac can say the magic word. It can only start a call.
+
+PRIVACY
+While it waits for the phrase, speech is recognized on your Mac. No audio is recorded
+or sent anywhere. Practice saves only how your Mac spells your magic word. Once a call starts, Claude hears you, as in any voice call.
+A small log of when it heard the phrase is kept in ~/Library/Logs/call-claude.log.
+
+UNINSTALL
+Turn off Open at login in Settings, quit it from the hat menu, and move it to the Trash.
+
+This is an unofficial helper. It is not made by or affiliated with Anthropic.
