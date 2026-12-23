@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Abraclaudabra for Mac</title>
+<meta name="claude:search" content="Download page for Abraclaudabra, a Mac menu bar app that starts a voice call with Claude when you say a magic word. Styled as a vaudeville magic show, with red curtains and a top hat you can tap to make a rabbit appear. Has the download button, install steps and privacy notes. Also called an app landing page.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Say the magic word, and your Mac calls Claude.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Figtree:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--red:#8f1d22;--deep:#5c0f14;--cream:#f6ecd8;--ink:#241a14;--sand:#e8c98c;--hat:#1f1c1a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--deep);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Limelight,Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sand);outline-offset:4px;border-radius:8px}
+.band{padding:clamp(36px,6vw,76px) max(5vw,20px)}
+.in{max-width:1080px;margin:auto}
+
+.stage{position:relative;color:var(--cream);text-align:center;overflow:hidden;padding-top:clamp(56px,7vw,84px);padding-bottom:0;
+  background:radial-gradient(ellipse 46% 74% at 50% 62%,#d9585044,transparent),repeating-linear-gradient(90deg,#8f1d22 0,#a3262a 26px,#7a161b 52px,#8f1d22 78px)}
+.swag{position:absolute;inset:0 0 auto;height:42px;background:radial-gradient(ellipse 60px 40px at 60px 0,#5c0f14 92%,#e8c98c 93% 99%,transparent) 0 0/120px 42px repeat-x}
+h1{font-size:clamp(38px,8.4vw,92px);color:var(--cream)}
+.stage .lead{font-size:clamp(18px,2.4vw,23px);margin:12px auto 24px;max-width:32em;text-wrap:balance}
+.get{display:inline-block;background:var(--sand);color:var(--ink);font-weight:800;font-size:19px;text-decoration:none;padding:15px 32px;border-radius:999px;box-shadow:0 5px 0 #a9853f}
+.get:hover{background:#f3dba8}.get:active{transform:translateY(4px);box-shadow:0 1px 0 #a9853f}
+.fine{font-size:15px;margin-top:16px}
+#hat{display:block;margin:clamp(0px,1vw,12px) auto 0;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;width:min(480px,92vw);position:relative;z-index:1}
+#hat svg{display:block;width:100%;height:auto;overflow:visible}
+#rabbit{transform:translateY(0);transition:transform .5s cubic-bezier(.3,1.7,.5,1)}
+.out #rabbit{transform:translateY(-128px)}
+.star{transform-box:fill-box;transform-origin:center;transition:transform .5s cubic-bezier(.3,1.7,.5,1)}
+.out .star{transform:scale(1.2) rotate(90deg)}
+.floor{position:absolute;inset:auto 0 0;height:92px;background:linear-gradient(#c08a52,#8d5c31);border-top:5px solid #e0b27a}
+
+.trick{background:var(--cream)}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:28px}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+h3{font-size:24px;margin-bottom:8px;color:var(--red)}
+.note{margin-top:32px;padding:18px 22px;background:#ecdcbc;border-radius:14px;max-width:46em}
+
+.sleeve{background:var(--red);color:var(--cream)}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,72px);align-items:start}
+.two h2{font-size:clamp(34px,5.4vw,58px);margin:0}
+ul{margin:0;padding:0;list-style:none;display:grid;gap:14px;font-size:18px}
+li b{color:var(--sand)}
+footer{color:var(--cream);text-align:center;font-size:15px}
+footer .get{margin-bottom:22px}
+@media(max-width:720px){ol,.two{grid-template-columns:minmax(0,1fr);gap:26px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="band stage" id="stage">
+  <div class="swag" aria-hidden="true"></div>
+  <div class="in">
+    <h1>Abraclaudabra</h1>
+    <p class="lead">Say the magic word, and your Mac calls Claude. No keyboard, no clicking, no wand.</p>
+    <a class="get" href="https://github.com/rfoster30/abraclaudabra/releases/latest/download/Abraclaudabra.dmg">Download for Mac</a>
+    <p class="fine">Free. Needs macOS 14 or later and the Claude desktop app.</p>
+  </div>
+  <div class="floor" aria-hidden="true"></div>
+  <button id="hat" aria-label="Tap the hat">
+    <svg viewBox="130 90 764 780" aria-hidden="true">
+      <defs><clipPath id="c"><path d="M0 -400H1024V586H794A282 66 0 0 1 230 586H0Z"/></clipPath>
+      <linearGradient id="g"><stop offset=".55" stop-color="#1f1c1a"/><stop offset="1" stop-color="#3b332d"/></linearGradient></defs>
+      <ellipse cx="512" cy="838" rx="236" ry="20" fill="#4a2a12" opacity=".5"/>
+      <ellipse cx="512" cy="586" rx="282" ry="66" fill="#2f2a26"/><ellipse cx="512" cy="582" rx="204" ry="40" fill="#0a0908"/>
+      <g clip-path="url(#c)"><g id="rabbit">
+        <g transform="translate(446 668) rotate(-12) scale(1.12)"><path d="M-46 0C-84-120-92-290-14-384C-6-394 8-394 16-384C92-290 78-120 46 0Z" fill="#fbf8f1"/><path d="M-20-30C-46-130-52-250 0-322C50-250 42-130 20-30Z" fill="#e3a79b"/></g>
+        <g transform="translate(568 668) rotate(12) scale(-1.12 1.12)"><path d="M-46 0C-84-120-92-290-14-384C-6-394 8-394 16-384C92-290 78-120 46 0Z" fill="#fbf8f1"/><path d="M-20-30C-46-130-52-250 0-322C50-250 42-130 20-30Z" fill="#e3a79b"/></g>
+        <ellipse cx="507" cy="756" rx="132" ry="124" fill="#fbf8f1"/>
+        <circle cx="462" cy="690" r="13" fill="#1f1c1a"/><circle cx="552" cy="690" r="13" fill="#1f1c1a"/><circle cx="466" cy="686" r="4" fill="#fff"/><circle cx="556" cy="686" r="4" fill="#fff"/>
+      </g></g>
+      <path d="M318 600L356 806C362 842 662 842 668 806L706 600C660 640 364 640 318 600Z" fill="url(#g)"/>
+      <path d="M325 640L337 706C420 742 604 742 687 706L699 640C610 676 414 676 325 640Z" fill="#e8c98c"/>
+      <path d="M230 586A282 66 0 0 0 794 586L716 582A204 40 0 0 1 308 582Z" fill="#1f1c1a"/><path d="M236 600A282 66 0 0 0 788 600" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="5"/>
+      <g fill="#f3dba8"><path class="star" d="M790 212Q802 288 878 300Q802 312 790 388Q778 312 702 300Q778 288 790 212Z"/><path class="star" d="M846 400Q852 434 886 440Q852 446 846 480Q840 446 806 440Q840 434 846 400Z"/><path class="star" d="M230 340Q237 385 282 392Q237 399 230 444Q223 399 178 392Q223 385 230 340Z"/></g>
+    </svg>
+  </button>
+</header>
+
+<main>
+<section class="band trick"><div class="in">
+  <h2>How the trick is done</h2>
+  <ol>
+    <li><h3>Drag it in</h3><p>Open the download and drag Abraclaudabra into Applications. The first time you open it, macOS will object. Go to System Settings, Privacy &amp; Security, and click Open Anyway.</p></li>
+    <li><h3>Say yes to the hat</h3><p>Allow the items in the setup window. A little hat appears in your menu bar. Ears up means it’s listening.</p></li>
+    <li><h3>Say the word</h3><p>“Abraclaudabra” calls Claude. “Hocus Pocus” calls Claude Duet, if you have it. Or make up your own in Settings.</p></li>
+  </ol>
+  <p class="note"><b>Why does macOS object?</b> The app isn’t registered with Apple yet, so your Mac can’t check who made it. Only open it if you trust where you got it.</p>
+</div></section>
+
+<section class="band sleeve"><div class="in two">
+  <h2>Nothing up our sleeves</h2>
+  <ul>
+    <li><b>It listens on your Mac.</b> While it waits for the magic word, no audio is recorded or sent anywhere.</li>
+    <li><b>Once a call starts, Claude hears you,</b> as in any voice call.</li>
+    <li><b>It knows when to vanish.</b> The mic goes off during calls and meetings, and when your Mac is locked.</li>
+    <li><b>Anyone nearby can say the word.</b> All it can do is start a call.</li>
+  </ul>
+</div></section>
+</main>
+
+<footer class="band"><div class="in">
+  <a class="get" href="https://github.com/rfoster30/abraclaudabra/releases/latest/download/Abraclaudabra.dmg">Download for Mac</a>
+  <p>Abraclaudabra is an unofficial helper. It isn’t made by or affiliated with Anthropic.</p>
+</div></footer>
+
+<script>
+{
+  const hat = document.getElementById('hat'), stage = document.getElementById('stage');
+  let sound;
+  // The same three-note sparkle the app plays when it hears you.
+  const sparkle = () => {
+    try {
+      sound ??= new AudioContext();
+      [1318.5, 1661.2, 1975.5].forEach((f, i) => {
+        const o = sound.createOscillator(), g = sound.createGain(), t = sound.currentTime + i * 0.07;
+        o.frequency.value = f; g.gain.setValueAtTime(0.13, t); g.gain.exponentialRampToValueAtTime(0.001, t + 0.45);
+        o.connect(g).connect(sound.destination); o.start(t); o.stop(t + 0.5);
+      });
+    } catch {}
+  };
+  hat.addEventListener('click', () => { if (stage.classList.toggle('out')) sparkle(); });
+}
+</script>
+</body>
+</html>
