@@ -34,8 +34,13 @@ h1{font-size:clamp(40px,6.3vw,80px);letter-spacing:-.02em}
 .how{background:var(--ivory)}
 h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:34px}
 ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
-h3{font-size:28px;margin-bottom:10px}
-.note{margin-top:38px;max-width:40em;color:var(--wine)}
+.how{text-align:center}
+.how h2{font-size:clamp(26px,3.4vw,40px);margin:0}
+.how em{display:block;color:var(--wine);font-size:clamp(43px,10.4vw,132px);line-height:1.1;letter-spacing:-.02em;margin-top:6px}
+.then{font-size:clamp(20px,2.2vw,25px);margin:14px 0 clamp(36px,5vw,64px)}
+ol p{max-width:19em;margin:auto;text-wrap:balance}
+h3{font-size:32px;margin-bottom:8px}
+.note{margin:clamp(32px,4vw,52px) auto 0;max-width:40em;font-size:16px}
 .sleeve{background:var(--ink);color:var(--ivory)}
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,80px)}
 .two h2{margin:0}
@@ -85,13 +90,14 @@ footer p{max-width:30em;font-size:16px}
 </div></header>
 <main>
 <section class="band how"><div class="in">
-  <h2>A trick in three parts</h2>
+  <h2>Just say <em>“Abraclaudabra”</em></h2>
+  <p class="then">Claude picks up. You can choose your own magic word, too.</p>
   <ol>
-    <li><h3>The drag</h3><p>Open the download and drag Abraclaudabra into Applications. The first time you open it, macOS will object. Go to System Settings, Privacy &amp; Security, and click Open Anyway.</p></li>
-    <li><h3>The nod</h3><p>Allow the items in the setup window. A small top hat appears in your menu bar. When its ears are up, it’s listening.</p></li>
-    <li><h3>The word</h3><p>“Abraclaudabra” calls Claude. “Hocus Pocus” calls Claude Duet, if you have it. Or choose your own in Settings.</p></li>
+    <li><h3>Drag</h3><p>Put the app in Applications.</p></li>
+    <li><h3>Open</h3><p>If your Mac objects, click Open Anyway in System Settings, under Privacy &amp; Security.</p></li>
+    <li><h3>Allow</h3><p>Say yes in the setup window. Ears up means it’s listening.</p></li>
   </ol>
-  <p class="note">macOS objects because the app isn’t registered with Apple yet, so your Mac can’t check who made it. Only open it if you trust where you got it.</p>
+  <p class="note">Your Mac objects because the app isn’t registered with Apple yet. Only open it if you trust where you got it.</p>
 </div></section>
 <section class="band sleeve"><div class="in two">
   <h2>Nothing up the sleeve</h2>
