@@ -3,93 +3,134 @@
 <head>
 <meta charset="utf-8">
 <title>Abraclaudabra for Mac</title>
-<meta name="claude:search" content="Download page for Abraclaudabra, a Mac menu bar app that starts a voice call with Claude when you say a magic word. An elegant card-trick theme: a large playing card shows a top hat with rabbit ears, mirrored like a king or queen, and turns over to reveal a magic word. Has the download button, install steps and privacy notes.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Say the magic word, and your Mac calls Claude.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;1,6..96,500&family=Jost:wght@400;500;600&display=swap">
+<meta name="claude:search" content="Download page for Abraclaudabra, a Mac menu bar app that starts a voice call with Claude when you say a magic word. Styled like a luxury hatmaker's product page, with one large top hat on stone whose rabbit ears lean toward the pointer. Has the download button, install steps and privacy notes. Also called an app landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap">
 <style>
-:root{color-scheme:light;--stone:#d3cabb;--ivory:#fbf8f1;--ink:#24211e;--wine:#8a1f35}
+:root{color-scheme:only light;--stone:#DDD5C6;--stone2:#B8AB94;--ink:#2B2926;--ivory:#FBF8F1;--rose:#E3A79B;--pad:max(5.5vw,20px)}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--stone);color:var(--ink);font:18px/1.55 Jost,"Avenir Next",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:500;line-height:1.06;margin:0;text-wrap:balance}
-p{margin:0}
-:focus-visible{outline:3px solid var(--wine);outline-offset:5px;border-radius:6px}
-.band{padding:clamp(40px,6vw,84px) max(5vw,20px)}
-.in{max-width:1120px;margin:auto}
-.top{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);align-items:center}
-h1{font-size:clamp(40px,6.3vw,80px);letter-spacing:-.02em}
-.lead{font-size:clamp(20px,2.2vw,25px);line-height:1.4;margin:18px 0 30px;max-width:20em}
-.get{display:inline-block;background:var(--ink);color:var(--ivory);font-weight:500;font-size:19px;text-decoration:none;padding:15px 30px;border-radius:6px}
-.get:hover{background:var(--wine)}
-.fine{font-size:16px;margin-top:16px}
-#card{display:block;width:min(370px,78vw);aspect-ratio:5/7;margin:auto;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;perspective:1400px;rotate:4deg;transition:rotate .4s}
-#card:hover{rotate:1deg}
-#turn{display:block;position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.4,.1,.2,1)}
-.over #turn{transform:rotateY(180deg)}
-.side{position:absolute;inset:0;border-radius:22px;background:var(--ivory);backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 1px 0 #fff inset,0 2px 3px #0003,0 28px 50px -18px #0007;overflow:hidden}
-.side svg{display:block;width:100%;height:100%}
-.back{transform:rotateY(180deg);background:var(--wine);color:var(--ivory);display:grid;place-content:center;gap:14px;padding:30px;box-shadow:0 0 0 12px var(--ivory) inset,0 28px 50px -18px #0007}
-.back i{font-size:22px;font-style:normal}
-#word{font-family:"Bodoni Moda",Didot,serif;font-style:italic;font-size:clamp(32px,9.6vw,45px);line-height:1.1}
-.how{background:var(--ivory)}
-h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:34px}
-ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
-.how{text-align:center}
-.how h2{font-size:clamp(26px,3.4vw,40px);margin:0}
-.how em{display:block;color:var(--wine);font-size:clamp(43px,10.4vw,132px);line-height:1.1;letter-spacing:-.02em;margin-top:6px}
-.then{font-size:clamp(20px,2.2vw,25px);margin:14px 0 clamp(36px,5vw,64px)}
-ol p{max-width:19em;margin:auto;text-wrap:balance}
-h3{font-size:32px;margin-bottom:8px}
-.note{margin:clamp(32px,4vw,52px) auto 0;max-width:40em;font-size:16px}
-.sleeve{background:var(--ink);color:var(--ivory)}
-.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,80px)}
-.two h2{margin:0}
-ul{margin:0;padding:0;list-style:none;display:grid;gap:16px}
-li b{font-weight:600}
-footer .in{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
-footer p{max-width:30em;font-size:16px}
-@media(max-width:700px){.top,ol,.two{grid-template-columns:minmax(0,1fr)}.top{text-align:center}.lead{margin-inline:auto}}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--stone);color:var(--ink);font:18px/1.55 "Instrument Sans","Helvetica Neue",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,ul{margin:0;padding:0}
+ol,ul{list-style:none}
+h1,h2,h3{font-weight:500;font-stretch:84%;line-height:1;letter-spacing:-.035em;text-wrap:balance}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px;border-radius:6px}
+.get{display:inline-block;background:var(--ink);color:var(--ivory);font-weight:600;font-size:19px;line-height:1.2;text-decoration:none;padding:19px 32px;border-radius:999px;transition:background .2s}
+.get:hover{background:#000}
+.get:focus-visible{border-radius:999px}
+
+/* Hero: a wall, a ledge, a hat. --h is the hat's height; the ledge line follows it. */
+.hero{--h:min(clamp(540px,88svh,940px),62vw);position:relative;isolation:isolate;overflow:hidden;min-height:max(100svh,600px);padding:0 var(--pad);display:flex;align-items:center;
+  background:radial-gradient(ellipse 62% 80% at 60% 30%,#EFE9DDcc,transparent 72%),linear-gradient(100deg,#DDD5C6,#C6BAA5)}
+.hero::before{content:"";position:absolute;z-index:-1;inset:auto 0 0;height:calc(var(--h)*.27);
+  background:linear-gradient(#D9D0BF,#C3B7A1 55%,#B8AB94);box-shadow:0 -1px 0 #EDE6D8}
+.words{position:relative;z-index:2;width:50%;padding-bottom:4vh}
+h1{font-size:clamp(48px,8.7vw,150px);font-stretch:78%;letter-spacing:-.05em;line-height:.95;margin-left:-.04em}
+.lead{font-size:clamp(21px,2.1vw,31px);line-height:1.28;letter-spacing:-.015em;max-width:19em;margin:clamp(14px,2vw,28px) 0 clamp(22px,2.8vw,40px);text-wrap:balance}
+.fine{font-size:16px;line-height:1.5;margin-top:18px;max-width:27em}
+#hat{position:absolute;z-index:1;right:max(2vw,calc(50vw - 760px));bottom:1.5%;height:var(--h);aspect-ratio:620/690;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#hat svg{display:block;width:100%;height:100%;overflow:visible;pointer-events:none}
+#hat:focus-visible{outline-offset:-10px;border-radius:28px}
+
+section{padding:clamp(72px,10vw,150px) var(--pad)}
+.in{max-width:1240px;margin:auto}
+h2{word-spacing:.07em;font-size:clamp(42px,6.6vw,96px);letter-spacing:-.045em;line-height:.98}
+
+.fit{background:var(--ivory)}
+.fit h2{font-size:clamp(28px,3.4vw,46px);letter-spacing:-.03em}
+.fit em{display:block;font-style:normal;font-weight:600;font-stretch:78%;font-size:clamp(46px,14.2vw,196px);letter-spacing:-.055em;line-height:1.02;margin:.04em 0 0 -.03em;white-space:nowrap}
+.then{font-size:clamp(20px,2.1vw,29px);line-height:1.3;letter-spacing:-.015em;margin-top:clamp(12px,1.6vw,24px)}
+.fit ol{margin-top:clamp(44px,6vw,84px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,64px)}
+h3{font-size:clamp(30px,3.3vw,46px);line-height:1.05;margin-bottom:10px}
+.fit li p{max-width:19em;text-wrap:balance}
+.why{margin-top:clamp(40px,5vw,68px);font-size:16px;max-width:44em}
+
+.manners{background:var(--ink);color:var(--ivory)}
+.manners .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:44px clamp(28px,5vw,80px);align-items:start}
+.manners ul{display:grid;gap:30px;font-size:clamp(18px,1.5vw,21px);padding-top:.5em}
+.manners li{max-width:32em;color:#D8D1C4}
+.manners b{display:block;font-weight:500;font-size:1.25em;line-height:1.3;letter-spacing:-.015em;color:var(--ivory)}
+.manners b.hear{color:var(--rose)}
+
+footer{padding:clamp(56px,7vw,100px) var(--pad);background:linear-gradient(#DDD5C6,#CABFAB)}
+footer .in{display:flex;flex-wrap:wrap;gap:28px 48px;align-items:center;justify-content:space-between}
+footer p{font-size:16px;max-width:28em}
+
+@media(max-width:979px){
+  .hero{--h:min(100vw,620px);flex-direction:column;align-items:flex-start;min-height:0;padding-top:clamp(32px,7vw,60px)}
+  .words{width:100%;padding:0}
+  h1{font-size:clamp(46px,16.4vw,136px)}
+  #hat{position:relative;right:auto;bottom:auto;align-self:center;margin:36px 0 12px}
+}
+@media(max-width:719px){
+  .fit ol,.manners .in{grid-template-columns:minmax(0,1fr)}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header class="band"><div class="in top">
-  <div>
+<header class="hero" id="hero">
+  <div class="words">
     <h1>Abraclaudabra</h1>
-    <p class="lead">Say the magic word, and your Mac calls Claude. The hands may stay in the pockets.</p>
+    <p class="lead">Say the magic word, and your Mac calls Claude. Wand not included, or needed.</p>
     <a class="get" href="https://github.com/rfoster30/abraclaudabra/releases/latest/download/Abraclaudabra.dmg">Download for Mac</a>
-    <p class="fine">Free. Needs macOS 14 or later and the Claude desktop app.</p>
+    <p class="fine">Free. Needs macOS 14 or later and the Claude desktop app. Your Mac will object at first; <a href="#fitting">here’s why</a>.</p>
   </div>
-  <button id="card" aria-label="Turn the card over">
-    <span id="turn">
-      <span class="side"><svg viewBox="0 0 500 700" aria-hidden="true">
-        <defs>
-          <clipPath id="top"><rect width="500" height="350"/></clipPath>
-          <clipPath id="brim"><path d="M0-400H1024V586H794A282 66 0 0 1 230 586H0Z"/></clipPath>
-          <linearGradient id="silk"><stop stop-color="#3a3531"/><stop offset=".3" stop-color="#24211e"/><stop offset=".72" stop-color="#24211e"/><stop offset=".86" stop-color="#57504a"/><stop offset="1" stop-color="#24211e"/></linearGradient>
-          <path id="star" d="M0-26Q4-4 26 0Q4 4 0 26Q-4 4-26 0Q-4-4 0-26Z"/>
-          <g id="ear"><path d="M-46 0C-84-120-92-290-14-384C-6-394 8-394 16-384C92-290 78-120 46 0Z" fill="#fff" stroke="#24211e" stroke-width="7"/><path d="M-20-30C-46-130-52-250 0-322C50-250 42-130 20-30Z" fill="#d9a7a3"/></g>
-          <g id="half" clip-path="url(#top)">
-            <g transform="translate(-67.4 -92) scale(.62)">
-              <ellipse cx="512" cy="586" rx="282" ry="66" fill="#3a3531"/><ellipse cx="512" cy="582" rx="204" ry="40" fill="#0d0c0b"/>
-              <g clip-path="url(#brim)"><use href="#ear" transform="translate(446 668) rotate(-12) scale(1.12)"/><use href="#ear" transform="translate(568 668) rotate(12) scale(-1.12 1.12)"/></g>
-              <path d="M322 600L336 720H688L702 600Z" fill="url(#silk)"/>
-              <path d="M230 586A282 66 0 0 0 794 586L716 582A204 40 0 0 1 308 582Z" fill="#24211e"/><path d="M236 602A282 66 0 0 0 788 602" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="5"/>
-              <path d="M331 676H693V720H331Z" fill="#8a1f35"/>
-            </g>
-            <text x="50" y="76" text-anchor="middle" font-family="Bodoni Moda,Didot,serif" font-size="62" fill="#8a1f35">A</text>
-            <use href="#star" x="50" y="112" fill="#8a1f35"/>
-            <use href="#star" transform="translate(428 118) scale(1.45)" fill="#8a1f35"/><use href="#star" transform="translate(446 176) scale(.65)" fill="#8a1f35"/>
-          </g>
-        </defs>
-        <use href="#half"/><use href="#half" transform="rotate(180 250 350)"/>
-      </svg></span>
-      <span class="side back"><i>Is this your word?</i><span id="word" aria-live="polite">Abraclaudabra</span></span>
-    </span>
+  <button id="hat" type="button" aria-label="Tap the hat to make its rabbit ears perk up">
+    <svg viewBox="202 290 620 690" aria-hidden="true" focusable="false">
+      <defs>
+        <clipPath id="mouth"><path d="M-900 -900H1900V586H794A282 66 0 0 1 230 586H-900Z"/></clipPath>
+        <!-- light comes from the upper left -->
+        <linearGradient id="silk" gradientUnits="userSpaceOnUse" x1="322" x2="702" y1="0" y2="0">
+          <stop offset="0" stop-color="#1b1917"/><stop offset=".09" stop-color="#34302c"/><stop offset=".2" stop-color="#6e665d"/><stop offset=".255" stop-color="#8d8478"/><stop offset=".32" stop-color="#5a534b"/><stop offset=".46" stop-color="#2b2825"/><stop offset=".74" stop-color="#161412"/><stop offset=".9" stop-color="#2a2623"/><stop offset=".97" stop-color="#4e473f"/><stop offset="1" stop-color="#2b2724"/>
+        </linearGradient>
+        <linearGradient id="fall" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#0b0a09" stop-opacity=".8"/><stop offset=".16" stop-color="#0b0a09" stop-opacity=".12"/><stop offset=".75" stop-color="#0b0a09" stop-opacity="0"/><stop offset="1" stop-color="#0b0a09" stop-opacity=".5"/></linearGradient>
+        <linearGradient id="band" gradientUnits="userSpaceOnUse" x1="322" x2="702" y1="0" y2="0">
+          <stop offset="0" stop-color="#8f5f56"/><stop offset=".12" stop-color="#cb9084"/><stop offset=".25" stop-color="#f3c6bb"/><stop offset=".42" stop-color="#d99c90"/><stop offset=".78" stop-color="#9a675d"/><stop offset=".95" stop-color="#b98075"/><stop offset="1" stop-color="#83564e"/>
+        </linearGradient>
+        <pattern id="rib" width="5" height="8" patternUnits="userSpaceOnUse"><path d="M1 0V8" stroke="#5b352e" stroke-opacity=".2" stroke-width="1.4"/></pattern>
+        <linearGradient id="brim" gradientUnits="userSpaceOnUse" x1="230" x2="794" y1="0" y2="0"><stop offset="0" stop-color="#4a443e"/><stop offset=".22" stop-color="#857c70"/><stop offset=".4" stop-color="#4b453f"/><stop offset=".7" stop-color="#211e1b"/><stop offset="1" stop-color="#3b3631"/></linearGradient>
+        <linearGradient id="back" gradientUnits="userSpaceOnUse" x1="230" x2="794" y1="0" y2="0"><stop offset="0" stop-color="#4a443e"/><stop offset=".14" stop-color="#6f675d"/><stop offset=".45" stop-color="#37322e"/><stop offset=".86" stop-color="#2f2b27"/><stop offset="1" stop-color="#3b3631"/></linearGradient>
+        <radialGradient id="deep" cx=".62" cy=".75" r=".7"><stop offset="0" stop-color="#4a302b"/><stop offset=".7" stop-color="#1d1412"/><stop offset="1" stop-color="#0c0908"/></radialGradient>
+        <linearGradient id="fur" gradientUnits="userSpaceOnUse" x1="-70" x2="75" y1="0" y2="0"><stop offset="0" stop-color="#fffdf8"/><stop offset=".55" stop-color="#FBF8F1"/><stop offset="1" stop-color="#ece5d8"/></linearGradient>
+        <linearGradient id="fur2" gradientUnits="userSpaceOnUse" x1="70" x2="-75" y1="0" y2="0"><stop offset="0" stop-color="#fffdf8"/><stop offset=".55" stop-color="#FBF8F1"/><stop offset="1" stop-color="#ece5d8"/></linearGradient>
+        <linearGradient id="pink" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="-322" y2="-60"><stop offset="0" stop-color="#efc0b5"/><stop offset=".5" stop-color="#E3A79B"/><stop offset="1" stop-color="#a96f64"/></linearGradient>
+        <linearGradient id="gloom" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="544" y2="640"><stop offset="0" stop-color="#1d1412" stop-opacity="0"/><stop offset="1" stop-color="#1d1412" stop-opacity=".75"/></linearGradient>
+        <filter id="b1" x="-40%" y="-150%" width="180%" height="400%"><feGaussianBlur stdDeviation="26 9"/></filter>
+        <filter id="b2" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="7 4"/></filter>
+        <clipPath id="crown"><path d="M322 600C352 700 356 806 340 906C346 956 678 956 684 906C668 806 672 700 702 600C660 640 364 640 322 600Z"/></clipPath>
+      </defs>
+      <ellipse cx="610" cy="926" rx="290" ry="26" fill="#4d4436" opacity=".5" filter="url(#b1)"/>
+      <ellipse cx="520" cy="934" rx="176" ry="15" fill="#1d1915" opacity=".8" filter="url(#b2)"/>
+      <ellipse cx="512" cy="586" rx="282" ry="66" fill="url(#back)"/>
+      <path d="M231 580A282 66 0 0 1 793 580" fill="none" stroke="#b5ab9b" stroke-opacity=".75" stroke-width="2.5"/>
+      <ellipse cx="512" cy="582" rx="204" ry="40" fill="url(#deep)"/>
+      <g clip-path="url(#mouth)">
+        <g class="ear" transform="translate(446 722) rotate(-10) scale(1.12)"><path fill="url(#fur)" d="M-46 0C-84-120-92-290-14-384C-6-394 8-394 16-384C92-290 78-120 46 0Z"/><path fill="url(#pink)" d="M-20-30C-46-130-52-250 0-322C50-250 42-130 20-30Z"/></g>
+        <g class="ear" transform="translate(568 722) rotate(15) scale(-1.12 1.12)"><path fill="url(#fur2)" d="M-46 0C-84-120-92-290-14-384C-6-394 8-394 16-384C92-290 78-120 46 0Z"/><path fill="url(#pink)" d="M-20-30C-46-130-52-250 0-322C50-250 42-130 20-30Z"/></g>
+        <ellipse cx="512" cy="582" rx="204" ry="40" fill="url(#gloom)"/>
+      </g>
+      <g clip-path="url(#crown)">
+        <path d="M300 590H724V960H300Z" fill="url(#silk)"/>
+        <path d="M300 636C400 680 624 680 724 636V716C624 760 400 760 300 716Z" fill="url(#band)"/>
+        <path d="M300 636C400 680 624 680 724 636V716C624 760 400 760 300 716Z" fill="url(#rib)"/>
+        <path d="M300 716C400 760 624 760 724 716" fill="none" stroke="#0b0a09" stroke-opacity=".5" stroke-width="4"/>
+        <path d="M300 600H724V960H300Z" fill="url(#fall)"/>
+      </g>
+      <path d="M230 586A282 66 0 0 0 794 586L716 582A204 40 0 0 1 308 582Z" fill="url(#brim)"/>
+      <path d="M308 582A204 40 0 0 0 716 582" fill="none" stroke="#a69b8b" stroke-opacity=".6" stroke-width="2"/>
+      <path d="M230 585A282 66 0 0 0 794 585A282 75 0 0 1 230 585Z" fill="#15120f"/>
+      <path d="M236 599A282 66 0 0 0 600 649" fill="none" stroke="#c9bfae" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+    </svg>
   </button>
-</div></header>
+</header>
+
 <main>
-<section class="band how"><div class="in">
+<section class="fit" id="fitting"><div class="in">
   <h2>Just say <em>“Abraclaudabra”</em></h2>
   <p class="then">Claude picks up. You can choose your own magic word, too.</p>
   <ol>
@@ -97,31 +138,116 @@ footer p{max-width:30em;font-size:16px}
     <li><h3>Open</h3><p>If your Mac objects, click Open Anyway in System Settings, under Privacy &amp; Security.</p></li>
     <li><h3>Allow</h3><p>Say yes in the setup window. Ears up means it’s listening.</p></li>
   </ol>
-  <p class="note">Your Mac objects because the app isn’t registered with Apple yet. Only open it if you trust where you got it.</p>
+  <p class="why">Your Mac objects because the app isn’t registered with Apple yet. Only open it if you trust where you got it.</p>
 </div></section>
-<section class="band sleeve"><div class="in two">
-  <h2>Nothing up the sleeve</h2>
+
+<section class="manners"><div class="in">
+  <h2>Good ears. Good manners.</h2>
   <ul>
     <li><b>It listens on your Mac.</b> While it waits for the magic word, no audio is recorded or sent anywhere.</li>
-    <li><b>Once a call starts, Claude hears you,</b> as in any voice call.</li>
+    <li><b class="hear">Once a call starts, Claude hears you.</b> As in any voice call.</li>
     <li><b>It knows when to vanish.</b> The mic goes off during calls and meetings, and when your Mac is locked.</li>
     <li><b>Anyone nearby can say the word.</b> All it can do is start a call.</li>
   </ul>
 </div></section>
 </main>
-<footer class="band"><div class="in">
-  <p>Abraclaudabra is an unofficial helper. It isn’t made by or affiliated with Anthropic.</p>
+
+<footer><div class="in">
   <a class="get" href="https://github.com/rfoster30/abraclaudabra/releases/latest/download/Abraclaudabra.dmg">Download for Mac</a>
+  <p>Abraclaudabra is an unofficial helper. It isn’t made by or affiliated with Anthropic.</p>
 </div></footer>
+
 <script>
 {
-  const card = document.getElementById('card'), word = document.getElementById('word');
-  const words = ['Abraclaudabra', 'Hocus Pocus', 'Open Sesame', 'Your choice'];
-  let n = 0;
-  card.addEventListener('click', () => {
-    if (!card.classList.contains('over')) word.textContent = words[n++ % words.length];
-    card.classList.toggle('over');
-  });
+  const hat = document.getElementById('hat');
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const L = 384, RAD = Math.PI / 180;
+  const ears = [...hat.querySelectorAll('.ear')].map((g, i) => ({
+    g, side: i ? 1 : -1, x: i ? 568 : 446, splay: i ? 15 : -10,
+    paths: [...g.children].map(p => ({ p, d: p.getAttribute('d') })),
+    // spring state: [value, velocity]
+    lean: [0, 0], lift: [0, 0]
+  }));
+
+  // Curl an ear along an arc: each point keeps its distance from the ear's spine.
+  const bend = (d, a) => {
+    if (Math.abs(a) < 1e-3) return d;
+    const n = d.match(/-?\d+(\.\d+)?/g).map(Number);
+    let k = 0;
+    return d.replace(/-?\d+(\.\d+)?/g, () => {
+      const j = k++, x = n[j - j % 2], t = -n[j - j % 2 + 1] / L, th = a * t;
+      const v = j % 2 ? -L / a * Math.sin(th) + x * Math.sin(th) : L / a * (1 - Math.cos(th)) + x * Math.cos(th);
+      return ' ' + v.toFixed(1) + ' ';
+    });
+  };
+
+  const draw = e => {
+    const lean = e.lean[0], lift = e.lift[0];
+    const turn = e.splay * (1 - .45 * lift) + lean * .22;
+    e.g.setAttribute('transform', `translate(${(e.x - lean * 1.7).toFixed(1)} ${722 - 64 * lift}) rotate(${turn.toFixed(2)}) scale(${-1.12 * e.side} 1.12)`);
+    // the right ear is mirrored, so its curl is too
+    for (const { p, d } of e.paths) p.setAttribute('d', bend(d, lean * 1.2 * RAD * -e.side));
+  };
+
+  let pointer = null, perkUntil = 0, frame = 0, last = 0, timer;
+  const goals = (e, now) => {
+    const up = now < perkUntil;
+    let lean = 0;
+    if (pointer && !still.matches) {
+      const r = hat.getBoundingClientRect();
+      const dx = pointer.x - (r.left + r.width * (e.x - 202) / 620);
+      lean = 44 * dx / (Math.abs(dx) + r.width * .45);
+      if (lean * e.side < 0) lean *= .72;   // the far ear is less committed
+    }
+    return [up ? lean * .35 : lean, up ? 1 : 0];
+  };
+  const spring = (s, goal, k, c, dt) => { s[1] += (k * (goal - s[0]) - c * s[1]) * dt; s[0] += s[1] * dt; };
+
+  const tick = now => {
+    const dt = Math.min(.032, (now - last) / 1000 || .016); last = now;
+    let busy = now < perkUntil;
+    for (const e of ears) {
+      const [a, b] = goals(e, now);
+      for (let i = 0; i < 2; i++) {
+        spring(e.lean, a, e.side > 0 ? 110 : 85, 13, dt / 2);
+        spring(e.lift, b, 260, 17, dt / 2);
+      }
+      if (Math.abs(a - e.lean[0]) + Math.abs(e.lean[1]) > .05 || Math.abs(b - e.lift[0]) + Math.abs(e.lift[1]) > .004) busy = true;
+      draw(e);
+    }
+    frame = busy ? requestAnimationFrame(tick) : 0;
+  };
+  const wake = () => {
+    if (still.matches) {            // no travel: just change pose
+      const now = performance.now();
+      for (const e of ears) { [e.lean[0], e.lift[0]] = goals(e, now); e.lean[1] = e.lift[1] = 0; draw(e); }
+    } else if (!frame) { last = performance.now(); frame = requestAnimationFrame(tick); }
+  };
+  const perk = () => {
+    perkUntil = performance.now() + 1500;
+    wake();
+    clearTimeout(timer); timer = setTimeout(wake, 1550);
+  };
+
+  // The same three-note sparkle the app plays when it hears you.
+  let sound;
+  const sparkle = () => {
+    try {
+      sound ??= new AudioContext();
+      [1318.5, 1661.2, 1975.5].forEach((f, i) => {
+        const o = sound.createOscillator(), g = sound.createGain(), t = sound.currentTime + i * .07;
+        o.frequency.value = f; g.gain.setValueAtTime(.09, t); g.gain.exponentialRampToValueAtTime(.001, t + .45);
+        o.connect(g).connect(sound.destination); o.start(t); o.stop(t + .5);
+      });
+    } catch {}
+  };
+
+  const hear = ev => { pointer = { x: ev.clientX, y: ev.clientY }; wake(); };
+  addEventListener('pointermove', hear, { passive: true });
+  addEventListener('pointerdown', ev => { hear(ev); perk(); }, { passive: true });
+  document.documentElement.addEventListener('pointerleave', () => { pointer = null; wake(); });
+  addEventListener('keydown', ev => { if (!ev.repeat && !ev.metaKey && !ev.ctrlKey && !ev.altKey) perk(); });
+  hat.addEventListener('click', () => { perk(); sparkle(); });
 }
 </script>
 </body>
