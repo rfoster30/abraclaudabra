@@ -4,9 +4,9 @@
 
 Say the magic word, and your Mac starts a voice call with Claude. No keyboard, no Siri.
 
-- **"Call Claude"** calls in the chat or session you're looking at, or opens a new chat from any other app.
-- **"Call Duet"** calls Claude Duet, if you have it.
-- Both magic words can be changed in Settings.
+- **"Abraclaudabra"** calls Claude in the chat or session you're looking at, or opens a new chat from any other app.
+- **"Hocus Pocus"** calls Claude Duet, if you have it.
+- Plain "Abracadabra" works too, and you can change both magic words in Settings.
 
 The hat in the menu bar shows what it's doing: ears up means it's listening, ears tucked in means it's off.
 

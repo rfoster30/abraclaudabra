@@ -524,11 +524,15 @@ if CommandLine.arguments.contains("--selftest") {
         ("Call Duet", .duet), ("please call duet", .duet), ("Call dude", .duet), ("hey dude", nil), ("Claude", nil), ("call", nil), ("the cloud", nil), ("call me later", nil), ("duet", nil),
         ("call Claude about the thing we said before", nil), ("recall clouds", nil), ("cloud call", nil)])
     check("Call Claude", "Run it Claude", [("run it cloud", .duet), ("Run it, Claude", .duet), ("call Claude", .claude), ("run it", nil), ("it Claude", nil)])
+    check(Target.claude.standard, Target.duet.standard, [("Abraclaudabra", .claude), ("Abracadabra!", .claude), ("abra cadabra", .claude), ("abra Claude abra", .claude), ("okay abra cloud abra", .claude),
+        ("Hocus Pocus", .duet), ("Hocus Pocus focus", .duet), ("hocuspocus", .duet), ("abra", nil), ("hocus", nil), ("focus", nil), ("Claude", nil), ("candelabra", nil), ("call Claude", nil)])
     check("Hey Jarvis", "", [("hey, Jarvis!", .claude), ("HeyJarvis", .claude), ("so hey Jarvis please", .claude), ("Jarvis", nil), ("hey Travis", nil)])
     check("Computer", "", [("computer", .claude), ("commuter rail", nil), ("compute", nil)])
     Phrase.override = [.claude: "Call Claude", .duet: "Call Duet"]
     if Phrase.problem(.duet, "Call Cloud") == nil { wrong.append("near-duplicate allowed") }
     if Phrase.problem(.claude, "Yo") == nil || Phrase.problem(.duet, "") != nil || Phrase.problem(.duet, "Run it Claude") != nil || Phrase.clean("  a   b ") != "a b" { wrong.append("phrase rules") }
+    Phrase.override = [.claude: Target.claude.standard, .duet: Target.duet.standard]
+    if Phrase.problem(.duet, "Abracadabra") == nil { wrong.append("same spell allowed twice") }
     Phrase.override = [.claude: "Call Claude"]
     if Phrase.problem(.claude, "") == nil { wrong.append("both off allowed") }
     let who = ["us.zoom.xos": true, "com.google.Chrome.helper": true, "com.microsoft.teams2": true, "com.apple.WebKit.GPU": true, "com.apple.avconferenced": true,

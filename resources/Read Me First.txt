@@ -1,7 +1,8 @@
 ABRACLAUDABRA
 Say the magic word.
 
-Say "Call Claude" and your Mac starts a voice call with Claude. No keyboard, no Siri.
+Say "Abraclaudabra" and your Mac starts a voice call with Claude. No keyboard, no Siri.
+(Plain "Abracadabra" works too.)
 
 You need: macOS 14 or later, and the Claude desktop app, signed in.
 
@@ -12,7 +13,7 @@ INSTALL
    Privacy & Security, scroll down, and click Open Anyway.
    Only do this if you trust the person who sent it to you.
 3. Allow the three items in the setup window.
-4. Say "Call Claude". To choose your own magic word, change it in Settings and
+4. Say "Abraclaudabra". To choose your own magic word, change it in Settings and
    click Practice.
 
 HOW IT BEHAVES
@@ -23,13 +24,14 @@ HOW IT BEHAVES
 - It turns off during calls, while another app (such as Zoom) uses the mic, while
   your Mac is locked or its screen is off, and after 5 idle minutes on battery.
   It listens again afterward.
-- If you have Claude Duet, it gets its own magic word: "Call Duet".
+- If you have Claude Duet, it gets its own magic word: "Hocus Pocus".
 - Anyone near your Mac can say the magic word. It can only start a call.
 
 PRIVACY
-While it waits for the phrase, speech is recognized on your Mac. No audio is recorded
-or sent anywhere. Practice saves only how your Mac spells your magic word. Once a call starts, Claude hears you, as in any voice call.
-A small log of when it heard the phrase is kept in ~/Library/Logs/call-claude.log.
+While it waits for the magic word, speech is recognized on your Mac. No audio is recorded
+or sent anywhere. Practice saves only how your Mac spells your
+magic word. Once a call starts, Claude hears you, as in any voice call.
+A small log of when it heard the magic word is kept in ~/Library/Logs/call-claude.log.
 
 UNINSTALL
 Turn off Open at login in Settings, quit it from the hat menu, and move it to the Trash.

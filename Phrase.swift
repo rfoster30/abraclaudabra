@@ -4,7 +4,7 @@ import AppKit
 enum Target: String, CaseIterable {
     case claude, duet
     var name: String { self == .claude ? "Claude" : "Claude Duet" }
-    var standard: String { self == .claude ? "Call Claude" : "Call Duet" }
+    var standard: String { self == .claude ? "Abraclaudabra" : "Hocus Pocus" }
 }
 let duetInstalled = NSWorkspace.shared.urlForApplication(withBundleIdentifier: duetID) != nil
 
@@ -41,6 +41,11 @@ enum Phrase {
         s.lowercased().replacingOccurrences(of: "’", with: "").replacingOccurrences(of: "'", with: "")
             .components(separatedBy: CharacterSet.alphanumerics.inverted).filter { !$0.isEmpty }
     }
+    // The original spell, and ways "Abraclaudabra" gets written down, all count as the same word.
+    private static func joined(_ w: some Sequence<String>) -> String {
+        let j = w.joined()
+        return ["abracadabra", "abraclaudeabra", "abracloudabra", "abraclawdabra"].contains(j) ? "abraclaudabra" : j
+    }
     static func distance(_ a: String, _ b: String) -> Int {
         let a = Array(a), b = Array(b)
         var row = Array(0...b.count)
@@ -61,11 +66,11 @@ enum Phrase {
     static func matches(_ heard: String, _ form: String, exact: Bool = false) -> Bool {
         let want = words(form), n = want.count
         guard n > 0 else { return false }
-        let tail = Array(words(heard).suffix(n + 2)), joined = want.joined()
-        for size in max(1, n - 1)...(n + 1) where size <= tail.count {
+        let tail = Array(words(heard).suffix(n + 2)), whole = joined(want)
+        for size in max(1, n - 1)...(n + 2) where size <= tail.count {
             for i in 0...(tail.count - size) {
                 let part = tail[i..<(i + size)]
-                if part.joined() == joined { return true }               // "hey jarvis" heard as "heyjarvis"
+                if joined(part) == whole { return true }               // "hey jarvis" heard as "heyjarvis"
                 if !exact, n > 1, size == n, zip(part, want).allSatisfy({ same($0, $1) }) { return true }
             }
         }
@@ -88,6 +93,6 @@ enum Phrase {
         return nil
     }
     static func caution(_ s: String) -> String? {
-        words(s).count == 1 ? "One word can go off by accident. Two or three words work better." : nil
+        words(s).count == 1 && s.count < 9 ? "One word can go off by accident. Two or three words work better." : nil
     }
 }
